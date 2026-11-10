@@ -16,6 +16,8 @@ import json
 import re
 import sys
 
+import utils.transport
+import utils.session
 VENDOR = "cargo/vendor"
 VENDOR_GIT = "cargo/vendor-git"
 COPY_RE = re.compile(r'^(cp -r --reflink=auto "flatpak-cargo/git/[^"]+" )"cargo/vendor/([^"/]+)"$')
